@@ -7,3 +7,7 @@
 
 ## v0.2.0
 Test 001: A; 0/12 individually confirmed. Test 002 pending. IndexedDB schema 1; local library only. No cloud backup or ink yet.
+
+
+## v0.3.0
+Test 002: A; 0/10 individually confirmed. Test 003 pending. Single-page ink editor; stroke history persisted in existing note records. Device verification pending.
