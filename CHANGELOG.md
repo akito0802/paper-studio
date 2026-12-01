@@ -93,3 +93,7 @@ User reports empty result on handwritten Japanese in split mode. Default ink sou
 
 ## v0.18.3 Offline handwriting lab
 Option A selected. Experimental local single-character template dictionary (up to 300 samples), nearest shape candidates. No pretrained Japanese handwriting model integrated yet; Tegaki/Zinnia and ctegaki require browser port and license review. Existing OCR retained. Runtime and accuracy unverified.
+
+
+## v0.18.3.1 Personal Handwriting+
+Test 022 B, 0/6 confirmed. Dedicated practice canvas replaces page sampling in dictionary mode; undo, clear, per-character counts/deletion, duplicate detection, shifted template comparison and optional stroke-count scoring. Existing dictionary retained. No pretrained model; runtime and accuracy unverified.
