@@ -83,3 +83,7 @@ Reported missing recognition result. Browser UMD bundle, PNG input, bounded load
 
 ## v0.18.2 OCR input repair
 User reports empty result on handwritten Japanese in split mode. Default ink source, current viewport crop, page preprocessing and OCR input preview. Same printed-text OCR model; recognition accuracy and runtime not verified.
+
+
+## v0.18.3 Offline handwriting lab
+Option A selected. Experimental local single-character template dictionary (up to 300 samples), nearest shape candidates. No pretrained Japanese handwriting model integrated yet; Tegaki/Zinnia and ctegaki require browser port and license review. Existing OCR retained. Runtime and accuracy unverified.
