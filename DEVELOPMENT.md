@@ -95,3 +95,7 @@ Test 022 B, 0/6 confirmed. Dedicated practice canvas replaces page sampling in d
 
 ## v0.18.4 Japanese Handwriting Engine
 Test 023 A, 0/12 confirmed. Experimental TensorFlow.js GraphModel import from local model.json, weights and labels.json (6507 entries); IndexedDB model persistence and single-character candidates. Model binaries not bundled; first load of runtime requires network, offline cold start not verified. No automatic model installation or sentence recognition. Source model: https://github.com/dariyooo/DaKanji-Single-Kanji-Recognition (MIT). Character recognition powered by machine learning from CaptainDario (DaAppLab). Runtime untested.
+
+
+## v0.18.4.1 Automatic Model Setup
+Test 024 A, 0/7 confirmed. Ordered labels from ysknkd/kanji; automatic same-origin model loading and GitHub Actions asset preparation from models-v1.0 release. Workflow completion, Pages deployment and inference not verified. Credit CaptainDario (DaAppLab), conversion ysknkd. Offline cold start not verified.
