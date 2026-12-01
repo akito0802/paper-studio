@@ -59,3 +59,7 @@ Test 013: A, 0/24 confirmed. Six themes, simple/pro/focus modes, local preferenc
 
 ## v0.15.0 Study Studio
 Test 014: A, 0/22 individually confirmed. Notebook flashcards, page mask objects, Unicode formula text, MediaRecorder local audio (5 minutes / size limit), playback and manual page bookmarks. No LaTeX renderer or automatic stroke/audio synchronization. Browser testing pending.
+
+
+## v0.16.0 Recognition Engine
+Test 015: A, 0/24 confirmed. Tesseract.js browser OCR, Japanese/English, page/ink/document sources, editable recognition results, search integration and text insertion. CDN/model downloads required; handwritten OCR experimental; math, chemistry, shape recognition and translation deferred. Runtime unverified.
