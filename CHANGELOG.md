@@ -53,3 +53,7 @@ Test 010: A, 0/26 individually confirmed. Raster PDF via jsPDF CDN, PNG/JPEG pag
 
 ## v0.12.0
 Test 011: A, 0/28 individually confirmed. Firebase configuration UI, Google popup auth, guest local mode, explicit manual upload/download without overwriting existing differing IDs. Firebase project and rules not deployed. 850KB per note limit, no automatic sync or Storage yet. Test 012 pending.
+
+
+## v0.13.0 Data Guardian
+Test 012-F: A, Google login confirmed 1/10; cloud transfer unverified. Local snapshots (5), opt-in 10-minute timer, PSBACKUP export/import, structural validation, copy restore, storage estimate. Encryption and automatic cloud conflict resolution deferred. Test 013 pending.
