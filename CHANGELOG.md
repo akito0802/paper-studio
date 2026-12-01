@@ -33,3 +33,7 @@
 
 ## v0.7.0
 Test 006: A, 0/18 individually confirmed. Double-tap zoom suppression via touch-action; lasso, transforms, clipboard, three layers, straight line and snapshot undo. Test 007 pending.
+
+
+## v0.8.0
+Test 007: A, 0/20 individually confirmed. Initial page objects: text, images, 16 shape choices, sticky notes, text stamps and tables; object drag, properties and persistence. Object undo and advanced formatting pending. Test 008 pending.
