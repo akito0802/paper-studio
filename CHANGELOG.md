@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 — Paper & Notebook
+- 15 basic paper templates, seven sizes, orientation, colors and spacing, nine cover styles, page add/duplicate/delete/navigation and legacy ink migration
+- Test 004: A, 16/16 user verified; Test 005 pending
+
 ## 0.4.0 — Advanced Ink Engine
 - Twelve simulated pen profiles, pressure and tilt on variable brushes, smoothing, speed/taper, texture, opacity and local presets
 - Test 003: A, 12/12 user verified; Test 004 pending
