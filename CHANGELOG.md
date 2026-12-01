@@ -57,3 +57,7 @@ Test 011: A, 0/28 individually confirmed. Firebase configuration UI, Google popu
 
 ## v0.13.0 Data Guardian
 Test 012-F: A, Google login confirmed 1/10; cloud transfer unverified. Local snapshots (5), opt-in 10-minute timer, PSBACKUP export/import, structural validation, copy restore, storage estimate. Encryption and automatic cloud conflict resolution deferred. Test 013 pending.
+
+
+## v0.14.0 Design Evolution
+Test 013: A, 0/24 confirmed. Six themes, simple/pro/focus modes, local preferences, responsive header, reduced motion. Browser verification pending; advanced toolbar customization deferred.
