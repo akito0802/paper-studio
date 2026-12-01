@@ -63,3 +63,7 @@ Test 014: A, 0/22 individually confirmed. Notebook flashcards, page mask objects
 
 ## v0.16.0 Recognition Engine
 Test 015: A, 0/24 confirmed. Tesseract.js browser OCR, Japanese/English, page/ink/document sources, editable recognition results, search integration and text insertion. CDN/model downloads required; handwritten OCR experimental; math, chemistry, shape recognition and translation deferred. Runtime unverified.
+
+
+## v0.17.0 Paper Intelligence
+Test 016: A, 0/24 confirmed. Local rule-based extractive summary, keyword retrieval, definition-based flashcard and quiz candidates, text cleanup, insertion and history. No generative AI or external API. Runtime verification pending.
