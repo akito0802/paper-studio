@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 — Mobile Writing
+- 4/6/9 split viewports, free zoom and pan, area navigator swipe, optional edge auto-advance, per-page viewport persistence and one-hand layout
+- Test 005: A, 0/18 individually verified; Test 006 pending
+
 ## 0.5.0 — Paper & Notebook
 - 15 basic paper templates, seven sizes, orientation, colors and spacing, nine cover styles, page add/duplicate/delete/navigation and legacy ink migration
 - Test 004: A, 16/16 user verified; Test 005 pending
