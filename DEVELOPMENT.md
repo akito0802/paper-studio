@@ -71,3 +71,7 @@ Test 016: A, 0/24 confirmed. Local rule-based extractive summary, keyword retrie
 
 ## v0.17.1 Handwriting Recognition+
 Test 017 B, 0/22 confirmed. Handwriting crop, contrast, threshold, scale, padding, multi-pass OCR with selectable candidates and layout options. Same OCR model; accuracy improvement unmeasured. Test 018 pending.
+
+
+## v0.18.0 Connected Workspace
+Test 018 A, 0/15 confirmed. Local note links, tasks, ICS export, page comments, rule-based tag suggestions and PSNOTE file sharing. No realtime collaboration, direct calendar sync or new access rules. Runtime verification pending.
