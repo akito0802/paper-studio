@@ -19,3 +19,7 @@ Test 003: A, 12/12 user confirmed. Test 004 pending. Brush simulation first iter
 
 ## v0.5.0
 Test 004: A, 16/16 user confirmed. Test 005 pending. Page schema 2; legacy first-page ink retained. Template and cover rendering initial implementation.
+
+
+## v0.6.0
+Test 005: A, 0/18 individually confirmed. Test 006 pending. Split view uses shared page coordinates; swipe on navigator, optional right-edge advance. Device verification pending.
