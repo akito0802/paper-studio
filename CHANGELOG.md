@@ -29,3 +29,7 @@
 
 ## 0.0.0
 - Initial placeholder
+
+
+## v0.7.0
+Test 006: A, 0/18 individually confirmed. Double-tap zoom suppression via touch-action; lasso, transforms, clipboard, three layers, straight line and snapshot undo. Test 007 pending.
