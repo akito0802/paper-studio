@@ -1,0 +1,5 @@
+# Paper Studio development
+
+20 phases approved: foundation, storage, basic ink, advanced ink, paper, mobile writing, advanced editing, objects, library, PDF import, export, cloud, protection, design, study/audio, recognition, AI, collaboration, QA, 1.0.0.
+
+555 planned feature entries (provisional total); individual mapping pending. Test 001: all device checks unverified. No drawing or cloud storage in 0.1.0.
