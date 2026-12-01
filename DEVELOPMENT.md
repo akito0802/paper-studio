@@ -31,3 +31,7 @@ Test 006: A, 0/18 individually confirmed. Double-tap zoom suppression via touch-
 
 ## v0.8.0
 Test 007: A, 0/20 individually confirmed. Initial page objects: text, images, 16 shape choices, sticky notes, text stamps and tables; object drag, properties and persistence. Object undo and advanced formatting pending. Test 008 pending.
+
+
+## v0.9.0
+Test 008: A, 0/20 individually confirmed. Library management, recursive duplication, move, tags, favorites, pinning, archive, trash, text search and views. Test 009 pending.
