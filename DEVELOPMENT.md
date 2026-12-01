@@ -15,3 +15,7 @@ Test 002: A; 0/10 individually confirmed. Test 003 pending. Single-page ink edit
 
 ## v0.4.0
 Test 003: A, 12/12 user confirmed. Test 004 pending. Brush simulation first iteration; physical stylus and performance verification pending.
+
+
+## v0.5.0
+Test 004: A, 16/16 user confirmed. Test 005 pending. Page schema 2; legacy first-page ink retained. Template and cover rendering initial implementation.
