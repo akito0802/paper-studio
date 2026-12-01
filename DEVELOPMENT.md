@@ -23,3 +23,7 @@ Test 004: A, 16/16 user confirmed. Test 005 pending. Page schema 2; legacy first
 
 ## v0.6.0
 Test 005: A, 0/18 individually confirmed. Test 006 pending. Split view uses shared page coordinates; swipe on navigator, optional right-edge advance. Device verification pending.
+
+
+## v0.7.0
+Test 006: A, 0/18 individually confirmed. Double-tap zoom suppression via touch-action; lasso, transforms, clipboard, three layers, straight line and snapshot undo. Test 007 pending.
