@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 — Ink Engine
+- Single-page canvas editor, pointer input, pen and eraser, color and width, undo/redo, stroke persistence, high-DPI rendering
+- Test 002: A, 0/10 individually verified; Test 003 pending
+
 ## 0.2.0 — Storage Foundation
 - IndexedDB transactional library creation and restoration
 - Schema version 1, basic integrity validation, save status and storage estimate
