@@ -55,3 +55,7 @@ Test 012-F: A, Google login confirmed 1/10; cloud transfer unverified. Local sna
 
 ## v0.14.0 Design Evolution
 Test 013: A, 0/24 confirmed. Six themes, simple/pro/focus modes, local preferences, responsive header, reduced motion. Browser verification pending; advanced toolbar customization deferred.
+
+
+## v0.15.0 Study Studio
+Test 014: A, 0/22 individually confirmed. Notebook flashcards, page mask objects, Unicode formula text, MediaRecorder local audio (5 minutes / size limit), playback and manual page bookmarks. No LaTeX renderer or automatic stroke/audio synchronization. Browser testing pending.
