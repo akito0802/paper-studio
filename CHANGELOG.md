@@ -73,3 +73,7 @@ Test 015: A, 0/24 confirmed. Tesseract.js browser OCR, Japanese/English, page/in
 
 ## v0.17.0 Paper Intelligence
 Test 016: A, 0/24 confirmed. Local rule-based extractive summary, keyword retrieval, definition-based flashcard and quiz candidates, text cleanup, insertion and history. No generative AI or external API. Runtime verification pending.
+
+
+## v0.17.1 Handwriting Recognition+
+Test 017 B, 0/22 confirmed. Handwriting crop, contrast, threshold, scale, padding, multi-pass OCR with selectable candidates and layout options. Same OCR model; accuracy improvement unmeasured. Test 018 pending.
