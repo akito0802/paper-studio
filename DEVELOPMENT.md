@@ -79,3 +79,7 @@ Test 018 A, 0/15 confirmed. Local note links, tasks, ICS export, page comments, 
 
 ## v0.18.1 OCR repair
 Reported missing recognition result. Browser UMD bundle, PNG input, bounded loading/recognition waits and explicit empty-result message. Root cause and runtime fix not yet verified.
+
+
+## v0.18.2 OCR input repair
+User reports empty result on handwritten Japanese in split mode. Default ink source, current viewport crop, page preprocessing and OCR input preview. Same printed-text OCR model; recognition accuracy and runtime not verified.
