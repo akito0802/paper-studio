@@ -43,3 +43,7 @@ Test 009: A, 0/24 individually confirmed. PDF.js CDN import, original PDF preser
 
 ## v0.11.0
 Test 010: A, 0/26 individually confirmed. Raster PDF via jsPDF CDN, PNG/JPEG page exports, 150/300/600 dpi with pixel limit, print window, PSNOTE/JSON single-note backup and restore. Test 011 pending; device tests pending.
+
+
+## v0.12.0
+Test 011: A, 0/28 individually confirmed. Firebase configuration UI, Google popup auth, guest local mode, explicit manual upload/download without overwriting existing differing IDs. Firebase project and rules not deployed. 850KB per note limit, no automatic sync or Storage yet. Test 012 pending.
