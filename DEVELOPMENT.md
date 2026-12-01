@@ -35,3 +35,7 @@ Test 007: A, 0/20 individually confirmed. Initial page objects: text, images, 16
 
 ## v0.9.0
 Test 008: A, 0/20 individually confirmed. Library management, recursive duplication, move, tags, favorites, pinning, archive, trash, text search and views. Test 009 pending.
+
+
+## v0.10.0
+Test 009: A, 0/24 individually confirmed. PDF.js CDN import, original PDF preservation, raster page backgrounds, PDF text search, image/camera and TXT/MD/CSV plain text import. PDF import requires network; max 25MB/60 pages; device tests pending. Test 010 pending.
