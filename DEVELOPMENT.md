@@ -75,3 +75,7 @@ Test 017 B, 0/22 confirmed. Handwriting crop, contrast, threshold, scale, paddin
 
 ## v0.18.0 Connected Workspace
 Test 018 A, 0/15 confirmed. Local note links, tasks, ICS export, page comments, rule-based tag suggestions and PSNOTE file sharing. No realtime collaboration, direct calendar sync or new access rules. Runtime verification pending.
+
+
+## v0.18.1 OCR repair
+Reported missing recognition result. Browser UMD bundle, PNG input, bounded loading/recognition waits and explicit empty-result message. Root cause and runtime fix not yet verified.
