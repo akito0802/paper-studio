@@ -3,3 +3,7 @@
 20 phases approved: foundation, storage, basic ink, advanced ink, paper, mobile writing, advanced editing, objects, library, PDF import, export, cloud, protection, design, study/audio, recognition, AI, collaboration, QA, 1.0.0.
 
 555 planned feature entries (provisional total); individual mapping pending. Test 001: all device checks unverified. No drawing or cloud storage in 0.1.0.
+
+
+## v0.2.0
+Test 001: A; 0/12 individually confirmed. Test 002 pending. IndexedDB schema 1; local library only. No cloud backup or ink yet.
