@@ -45,3 +45,7 @@ Test 008: A, 0/20 individually confirmed. Library management, recursive duplicat
 
 ## v0.10.0
 Test 009: A, 0/24 individually confirmed. PDF.js CDN import, original PDF preservation, raster page backgrounds, PDF text search, image/camera and TXT/MD/CSV plain text import. PDF import requires network; max 25MB/60 pages; device tests pending. Test 010 pending.
+
+
+## v0.11.0
+Test 010: A, 0/26 individually confirmed. Raster PDF via jsPDF CDN, PNG/JPEG page exports, 150/300/600 dpi with pixel limit, print window, PSNOTE/JSON single-note backup and restore. Test 011 pending; device tests pending.
