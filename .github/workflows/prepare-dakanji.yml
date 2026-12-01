@@ -1,0 +1,42 @@
+name: Prepare DaKanji model
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/prepare-dakanji.yml'
+permissions:
+  contents: write
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and validate model
+        run: |
+          curl --fail --location --retry 3 https://github.com/ysknkd/kanji/releases/download/models-v1.0/dakanji-tfjs-v1.2.zip -o /tmp/dakanji.zip
+          python - <<'PY'
+          import zipfile,json,pathlib
+          dest=pathlib.Path('models/dakanji')
+          with zipfile.ZipFile('/tmp/dakanji.zip') as z:
+              entries=[n for n in z.namelist() if pathlib.PurePosixPath(n).name=='model.json']
+              assert len(entries)==1
+              entry=entries[0]
+              manifest=json.loads(z.read(entry))
+              for group in manifest['weightsManifest']:
+                  for name in group['paths']:
+                      assert pathlib.PurePosixPath(name).name==name
+                      data=z.read(str(pathlib.PurePosixPath(entry).parent / name))
+                      assert 0<len(data)<95*1024*1024
+                      (dest/name).write_bytes(data)
+              (dest/'model.json').write_text(json.dumps(manifest))
+          PY
+      - name: Commit model files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add models/dakanji/
+          if ! git diff --cached --quiet; then
+            git commit -m "Install DaKanji v1.2 model assets"
+            git pull --rebase
+            git push
+          fi
