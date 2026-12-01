@@ -91,3 +91,7 @@ Option A selected. Experimental local single-character template dictionary (up t
 
 ## v0.18.3.1 Personal Handwriting+
 Test 022 B, 0/6 confirmed. Dedicated practice canvas replaces page sampling in dictionary mode; undo, clear, per-character counts/deletion, duplicate detection, shifted template comparison and optional stroke-count scoring. Existing dictionary retained. No pretrained model; runtime and accuracy unverified.
+
+
+## v0.18.4 Japanese Handwriting Engine
+Test 023 A, 0/12 confirmed. Experimental TensorFlow.js GraphModel import from local model.json, weights and labels.json (6507 entries); IndexedDB model persistence and single-character candidates. Model binaries not bundled; first load of runtime requires network, offline cold start not verified. No automatic model installation or sentence recognition. Source model: https://github.com/dariyooo/DaKanji-Single-Kanji-Recognition (MIT). Character recognition powered by machine learning from CaptainDario (DaAppLab). Runtime untested.
