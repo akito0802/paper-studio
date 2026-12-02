@@ -113,3 +113,7 @@ Test 025 A, 0/12 confirmed. DaKanji model manifest exists in repository. Kana-on
 
 ## v0.18.5.1 Recognition UI+
 Additional test 024 B, 0/7 confirmed. Responsive square writing pad, visual center guides excluded from inference, larger candidate buttons, result delete and clear, status accessibility. Runtime and Pages deployment unverified.
+
+
+## v0.18.5.2 Recognition Accuracy+
+Test 027 C, 0/12 confirmed. Centered aspect-preserving stroke rasterization, fixed normalized stroke width, five size/width/offset variants, reciprocal-rank aggregation, fast single-pass mode, stale candidate clearing. No retraining; accuracy, latency and runtime unverified.
