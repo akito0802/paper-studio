@@ -105,3 +105,7 @@ Test 023 A, 0/12 confirmed. Experimental TensorFlow.js GraphModel import from lo
 
 ## v0.18.4.1 Automatic Model Setup
 Test 024 A, 0/7 confirmed. Ordered labels from ysknkd/kanji; automatic same-origin model loading and GitHub Actions asset preparation from models-v1.0 release. Workflow completion, Pages deployment and inference not verified. Credit CaptainDario (DaAppLab), conversion ysknkd. Offline cold start not verified.
+
+
+## v0.18.5 Kana Recognition+
+Test 025 A, 0/12 confirmed. DaKanji model manifest exists in repository. Kana-only candidate filtering (default), hiragana/katakana/all modes, up to eight candidates, tap-to-append sequential character entry and copy. No model retraining or automatic sentence segmentation. Runtime and accuracy unverified.
