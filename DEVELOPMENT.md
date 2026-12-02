@@ -103,3 +103,7 @@ Test 024 A, 0/7 confirmed. Ordered labels from ysknkd/kanji; automatic same-orig
 
 ## v0.18.5 Kana Recognition+
 Test 025 A, 0/12 confirmed. DaKanji model manifest exists in repository. Kana-only candidate filtering (default), hiragana/katakana/all modes, up to eight candidates, tap-to-append sequential character entry and copy. No model retraining or automatic sentence segmentation. Runtime and accuracy unverified.
+
+
+## v0.18.5.1 Recognition UI+
+Additional test 024 B, 0/7 confirmed. Responsive square writing pad, visual center guides excluded from inference, larger candidate buttons, result delete and clear, status accessibility. Runtime and Pages deployment unverified.
